@@ -25,6 +25,7 @@ The course constitutes an introduction to modern techniques in the field of natu
 **08.11.2026** &emsp; [Assignment 3](https://drive.google.com/file/d/1OztfhkHJV4liVJsfKMfgP4-wsecx5lAz/view?usp=sharing) released!   
 **12.11.2026** &emsp; [Assignment 4](https://drive.google.com/file/d/1OKVwjyyGzZa5GkveHd2W8Tvea_jozoio/view?usp=sharing) released!   
 **20.11.2026** &emsp; [Assignment 5](https://drive.google.com/file/d/15Sp6N4gHDtdKYG4HEOBBf40UMnAsrW2c/view?usp=sharing) released!   
+**30.11.2026** &emsp; [Assignment 6](https://drive.google.com/file/d/1BbMF4B8Dtatmaeez6WKvH2C391k7g6uO/view?usp=sharing) released!   
 
 ## Organisation
 
@@ -94,6 +95,7 @@ The class assignments were crafted to dovetail nicely with the lecture contents 
 - [Assignment 3](https://drive.google.com/file/d/1OztfhkHJV4liVJsfKMfgP4-wsecx5lAz/view?usp=sharing)   
 - [Assignment 4](https://drive.google.com/file/d/1OKVwjyyGzZa5GkveHd2W8Tvea_jozoio/view?usp=sharing)   
 - [Assignment 5](https://drive.google.com/file/d/15Sp6N4gHDtdKYG4HEOBBf40UMnAsrW2c/view?usp=sharing)   
+- [Assignment 6](https://drive.google.com/file/d/1BbMF4B8Dtatmaeez6WKvH2C391k7g6uO/view?usp=sharing)   
 
 **Very important:**
 *<u>We require the solutions to be properly typeset.</u>*
