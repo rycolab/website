@@ -562,7 +562,9 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td>25.11.2026</td>
       <td>Dependency Parsing with the Matrix-Tree Theorem, Assignment 5 introduction</td>
       <td>Nataliia</td>
-      <td></td>
+      <td>
+        <a href="https://drive.google.com/file/d/1-4BA0eBw3YHT4B0BDw1TQql1g6MRuFFe/view?usp=sharing" target="_blank"> MTT and Assignment 5 Intro Slides</a>
+      </td>
     </tr>
     <tr>
       <th scope="row">12</th>
