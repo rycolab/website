@@ -404,7 +404,10 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
         <a href="http://nlp.seas.harvard.edu/annotated-transformer/">The Annotated Transformer</a></br>
         <a href="https://jalammar.github.io/illustrated-transformer/">The Illustrated Transformer</a></br>
         <a href="https://lilianweng.github.io/posts/2020-04-07-the-transformer-family/">The Transformer Family</a></td>
-      <td></td>
+      <td>
+        <a href="https://drive.google.com/file/d/14AAKM-dKWCSzvdAaN0-vLky8TZlMlX_f/view?usp=sharing" target="_blank">Week 11 Exercises</a></br>
+        <a href="https://drive.google.com/file/d/1HM3XZreqGdeeyVekzx8-hyU4sFVFHhsX/view?usp=sharing" target="_blank">Week 11 Solutions</a>
+      </td>
     </tr>
     <tr>
       <td>1.12.2026</td>
