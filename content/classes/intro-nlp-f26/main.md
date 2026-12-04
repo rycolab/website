@@ -571,7 +571,9 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td>2.12.2026</td>
       <td>Semantic Parsing with CCGs</td>
       <td>Eleftheria</td>
-      <td></td>
+      <td>
+        <a href="https://drive.google.com/file/d/10qMblsreaHerJyLnYLy_7j98kUqvJ-dl/view?usp=sharing" target="_blank"> CCG Slides</a>
+      </td>
     </tr>
     <tr>
       <th scope="row">13</th>
