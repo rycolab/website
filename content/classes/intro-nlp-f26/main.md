@@ -291,7 +291,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <th rowspan=2 scope="row">7</th>
       <td>2.11.2026</td>
       <td>Part-of-Speech Tagging with CRFs</td>
-      <td></td>
+      <td><a href="https://drive.google.com/file/d/13GHux2SZmRo8d0G7U68yrRfNYwIGyJzh/view?usp=drive_link" target="_blank">Lecture 6</a></td>
       <td>Eisenstein Ch. 7 and 8</td>
       <td><a href="https://timvieira.github.io/blog/post/2015/04/29/multiclass-logistic-regression-and-conditional-random-fields-are-the-same-thing/" target="_blank">Tim Vieira's Blog</a></br>
         <a href="https://dl.acm.org/doi/10.5555/645529.658277" target="_blank">McCallum et al. (2000)</a></br>
