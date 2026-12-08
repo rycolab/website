@@ -249,7 +249,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
     <tr>
       <th rowspan=2 scope="row">5</th>
       <td>19.10.2026</td>
-      <td>Language Modeling with <em>n</em>-grams and LSTMs</td>
+      <td>Language Modeling with <em>n</em>-grams and RNNs</td>
       <td><a href="https://drive.google.com/file/d/1mAxnor0i74j9GUPmBjHgVEcmrYP7Bm39/view?usp=drive_link" target="_blank">Lecture 5</a></td>
       <td>Eisenstein Ch. 6;</br>Goodfellow, Bengio and Courville Ch. 10</td>
       <td><a href="https://nlp.stanford.edu/~wcmac/papers/20050421-smoothing-tutorial.pdf" target="_blank">Good Tutorial on n-gram smoothing</a></br>
@@ -273,6 +273,23 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
     <tr>
       <th rowspan=2 scope="row">6</th>
       <td>26.10.2026</td>
+      <td>Tokenization, language modeling</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>27.10.2026</td>
+      <td>Language Modeling with <em>n</em>-grams and RNNs</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <th rowspan=2 scope="row">7</th>
+      <td>2.11.2026</td>
       <td>Part-of-Speech Tagging with CRFs</td>
       <td></td>
       <td>Eisenstein Ch. 7 and 8</td>
@@ -287,16 +304,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       </td>
     </tr>
     <tr>
-      <td>27.10.2026</td>
-      <td>Part-of-Speech Tagging with CRFs</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th rowspan=2 scope="row">7</th>
-      <td>2.11.2026</td>
+      <td>3.11.2026</td>
       <td>Transliteration with WFSTs</td>
       <td><a href="https://drive.google.com/file/d/1t9PQGQu0DRZxN0bYdzI5ZykGdUvjKNXI/view?usp=drive_link" target="_blank">Lecture 7</a></td>
       <td>Eisenstein Ch. 9</td>
@@ -309,7 +317,12 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       </td>
     </tr>
     <tr>
-      <td>3.11.2026</td>
+    </tr>
+    <tr>
+    </tr>
+    <tr>
+      <th rowspan=2 scope="row">8</th>
+      <td>9.11.2026</td>
       <td>Transliteration with WFSTs</td>
       <td></td>
       <td></td>
@@ -317,12 +330,20 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
     </tr>
     <tr>
-    </tr>
+      <td>10.11.2026</td>
+      <td>Transliteration with WFSTs</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>  
     <tr>
     </tr>
     <tr>
-      <th rowspan=2 scope="row">8</th>
-      <td>9.11.2026</td>
+    </tr>
+    <tr>
+      <th rowspan=2 scope="row">9</th>
+      <td>16.11.2026</td>
       <td>Context-Free Parsing with CKY</td>
       <td><a href="https://drive.google.com/file/d/1irwmEz-GNgZQNysfR0pU9dQwteJRm8aX/view?usp=drive_link" target="_blank">Lecture 8</a></td>
       <td>Eisenstein Ch. 10</td>
@@ -337,7 +358,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       </td>
     </tr>
     <tr>
-      <td>10.11.2026</td>
+      <td>17.11.2026</td>
       <td>No lecture</td>
       <td></td>
       <td></td>
@@ -345,12 +366,8 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
     </tr>  
     <tr>
-    </tr>
-    <tr>
-    </tr>
-    <tr>
-      <th rowspan=2 scope="row">9</th>
-      <td>16.11.2026</td>
+      <th rowspan=2 scope="row">10</th>
+      <td>23.11.2026</td>
       <td>Dependency Parsing with the Matrix-Tree Theorem</td>
       <td><a href="https://drive.google.com/file/d/1RMW54MO40O0HfrFStu3o8Ou5bL1f-bNL/view?usp=drive_link" target="_blank">Lecture 9</a></td>
       <td>Eisenstein Ch. 11</td>
@@ -364,7 +381,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       </td>
     </tr>
     <tr>
-      <td>17.11.2026</td>
+      <td>24.11.2026</td>
       <td>No lecture</td>
       <td></td>
       <td></td>
@@ -372,8 +389,16 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
     </tr>  
     <tr>
-      <th rowspan=2 scope="row">10</th>
-      <td>23.11.2026</td>
+      <th rowspan=2 scope="row">11</th>
+      <td>30.11.2026</td>
+      <td>No lecture</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>1.12.2026</td>
       <td>Semantic Parsing with CCGs</td>
       <td><a href="https://drive.google.com/file/d/1IWEdT6urDDudxRVRIeKYjsrMEKfGe9b1/view?usp=drive_link" target="_blank">Lecture 10</a></td>
       <td>Eisenstein Ch. 9.3 and 12</td>
@@ -386,16 +411,8 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       </td>
     </tr>
     <tr>
-      <td>24.11.2026</td>
-      <td>No lecture</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>  
-    <tr>
-      <th rowspan=2 scope="row">11</th>
-      <td>30.11.2026</td>
+      <th rowspan=2 scope="row">12</th>
+      <td>7.12.2026</td>
       <td>Machine Translation with Transformers</td>
       <td><a href="https://drive.google.com/file/d/1iOtC399cvT61uUz7T7h9gBRy82pT56SQ/view?usp=drive_link" target="_blank">Lecture 11</a></td>
       <td>Eisenstein Ch. 18</td>
@@ -410,25 +427,8 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       </td>
     </tr>
     <tr>
-      <td>1.12.2026</td>
-      <td>No lecture</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th rowspan=2 scope="row">12</th>
-      <td>7.12.2026</td>
-      <td>Axes of Modeling</td>
-      <td></td>
-      <td>Review Eisenstein Ch. 2;</br>Goodfellow, Bengio and Courville Ch. 5 and 11</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td>8.12.2026</td>
-      <td>No lecture</td>
+      <td>Machine Translation with Transformers</td>
       <td></td>
       <td></td>
       <td></td>
@@ -437,14 +437,10 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
     <tr>
       <th rowspan=2 scope="row">13</th>
       <td>14.12.2026</td>
-      <td>Bias and Fairness in NLP</td>
+      <td>Axes of Modeling</td>
       <td></td>
+      <td>Review Eisenstein Ch. 2;</br>Goodfellow, Bengio and Courville Ch. 5 and 11</td>
       <td></td>
-      <td><a href="https://papers.nips.cc/paper/6228-man-is-to-computer-programmer-as-woman-is-to-homemaker-debiasing-word-embeddings.pdf" target="_blank">Bolukabasi et al. (2016)</a></br>
-        <a href="https://arxiv.org/abs/1903.03862" target="_blank">Gonen and Goldberg (2019)</a></br>
-        <a href="https://arxiv.org/abs/1909.00871" target="_blank">Hall Maudslay et al. (2019)</a></br>
-        <a href="https://arxiv.org/abs/2009.09435" target="_blank">Vargas and Cotterell (2020)</a></br>
-        <a href="http://ciml.info/dl/v0_99/ciml-v0_99-ch08.pdf" target="_blank">A Course in Machine Learning Chapter 8</a></td>
       <td></td>
     </tr>
     <tr>
@@ -593,5 +589,15 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
     </tr>
     
+    <!-- Parked until it is decided whether Bias and Fairness in NLP is taught on 15.12.2026:
+    <tr>
+      <td>Bias and Fairness in NLP</td>
+      <td><a href="https://papers.nips.cc/paper/6228-man-is-to-computer-programmer-as-woman-is-to-homemaker-debiasing-word-embeddings.pdf" target="_blank">Bolukabasi et al. (2016)</a></br>
+        <a href="https://arxiv.org/abs/1903.03862" target="_blank">Gonen and Goldberg (2019)</a></br>
+        <a href="https://arxiv.org/abs/1909.00871" target="_blank">Hall Maudslay et al. (2019)</a></br>
+        <a href="https://arxiv.org/abs/2009.09435" target="_blank">Vargas and Cotterell (2020)</a></br>
+        <a href="http://ciml.info/dl/v0_99/ciml-v0_99-ch08.pdf" target="_blank">A Course in Machine Learning Chapter 8</a></td>
+    </tr>
+    -->
   </tbody>
 </table>
