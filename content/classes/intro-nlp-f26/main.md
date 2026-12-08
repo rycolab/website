@@ -298,7 +298,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <th rowspan=2 scope="row">7</th>
       <td>2.11.2026</td>
       <td>Transliteration with WFSTs</td>
-      <td></td>
+      <td><a href="https://drive.google.com/file/d/1t9PQGQu0DRZxN0bYdzI5ZykGdUvjKNXI/view?usp=drive_link" target="_blank">Lecture 7</a></td>
       <td>Eisenstein Ch. 9</td>
       <td><a href="https://rycolab.io/classes/aflt-s22/" target="_blank">AFLT Course Notes</a> Chapters 1, 2, and 3</br>
       <a href="https://www.aclweb.org/anthology/J98-4003.pdf" target="_blank">Knight and Graehl (1998)</a></br>
@@ -324,7 +324,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <th rowspan=2 scope="row">8</th>
       <td>9.11.2026</td>
       <td>Context-Free Parsing with CKY</td>
-      <td></td>
+      <td><a href="https://drive.google.com/file/d/1irwmEz-GNgZQNysfR0pU9dQwteJRm8aX/view?usp=drive_link" target="_blank">Lecture 8</a></td>
       <td>Eisenstein Ch. 10</td>
       <td><a href="http://www.cs.columbia.edu/~mcollins/io.pdf" target="_blank">The Inside-Outside Algorithm</a></br>
         <a href="https://www.cs.jhu.edu/~jason/465/PowerPoint/lect08-parse.ppt" target="_blank">Jason Eisner’s Slides</a></br>
@@ -352,7 +352,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <th rowspan=2 scope="row">9</th>
       <td>16.11.2026</td>
       <td>Dependency Parsing with the Matrix-Tree Theorem</td>
-      <td></td>
+      <td><a href="https://drive.google.com/file/d/1RMW54MO40O0HfrFStu3o8Ou5bL1f-bNL/view?usp=drive_link" target="_blank">Lecture 9</a></td>
       <td>Eisenstein Ch. 11</td>
       <td><a href="https://www.aclweb.org/anthology/D07-1015/" target="_blank">Koo et al. (2007)</a></br>
         <a href="https://www.aclweb.org/anthology/D07-1014/" target="_blank">Smith and Smith (2007)</a></br>
@@ -375,7 +375,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <th rowspan=2 scope="row">10</th>
       <td>23.11.2026</td>
       <td>Semantic Parsing with CCGs</td>
-      <td></td>
+      <td><a href="https://drive.google.com/file/d/1IWEdT6urDDudxRVRIeKYjsrMEKfGe9b1/view?usp=drive_link" target="_blank">Lecture 10</a></td>
       <td>Eisenstein Ch. 9.3 and 12</td>
       <td><a href="https://www.aclweb.org/anthology/P88-1034/" target="_blank">Weir and Joshi (1988)</a></br>
         <a href="https://www.aclweb.org/anthology/Q14-1032/" target="_blank">Kuhlmann and Satta (2014)</a></br>
@@ -397,7 +397,7 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <th rowspan=2 scope="row">11</th>
       <td>30.11.2026</td>
       <td>Machine Translation with Transformers</td>
-      <td></td>
+      <td><a href="https://drive.google.com/file/d/1iOtC399cvT61uUz7T7h9gBRy82pT56SQ/view?usp=drive_link" target="_blank">Lecture 11</a></td>
       <td>Eisenstein Ch. 18</td>
       <td>
         <a href="https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf" target="_blank">Vaswani et al. (2017)</a></br>
