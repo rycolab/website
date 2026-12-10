@@ -65,9 +65,17 @@ subtitle = "[SEE ALL CLASSES](/classes)"
   fractions = false
 +++
 
+## [Reproducible Science in the Age of AI](classes/nlp-bachelor-seminar-s27)
+**ETH Zürich** <span class="middot-divider"></span> **Spring 2027**
+TBA
+
 ## [Natural Language Processing](classes/intro-nlp-f26)
 **ETH Zürich** <span class="middot-divider"></span> **Fall 2026**
 This course presents topics in natural language processing with an emphasis on modern techniques, primarily focusing on statistical and deep learning approaches. The course provides an overview of the primary areas of research in language processing as well as a detailed exploration of the models and techniques used both in research and in commercial natural language systems.
+
+## [Machine Learning and Computational Complexity](classes/nlp-bachelor-seminar-f26)
+**ETH Zürich** <span class="middot-divider"></span> **Fall 2026**
+This Bachelor’s seminar investigates the computational foundations of modern machine learning. We examine how model complexity, data availability, and algorithmic design interact to determine what learning systems can and cannot achieve, highlighting classic results from computational learning theory.
 
 ## [The Algebra and Logic Underlying Language Models](classes/esslli-26)
 **ETH Zürich** <span class="middot-divider"></span> **Summer 2026**
