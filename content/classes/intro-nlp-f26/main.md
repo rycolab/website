@@ -579,7 +579,9 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td>9.12.2026</td>
       <td>Machine Translation with Transformers, Assignment 6 introduction</td>
       <td>Samuele</td>
-      <td></td>
+      <td>
+        <a href="https://drive.google.com/file/d/1JpiQ4vwAXaudL3Il7SX29CPKdjCZCGbm/view?usp=sharing" target="_blank"> Transformers and Assignment 6 Intro Slides</a>
+      </td>
     </tr>
     <tr>
       <th scope="row">14</th>
