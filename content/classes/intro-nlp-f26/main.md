@@ -441,7 +441,10 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
       <td>Review Eisenstein Ch. 2;</br>Goodfellow, Bengio and Courville Ch. 5 and 11</td>
       <td></td>
-      <td></td>
+      <td>
+        <a href="https://drive.google.com/file/d/1k6mfuuV-OBWr6H4LylrFD9rYsWitHPl5/view?usp=sharing" target="_blank">Week 12 Exercises</a></br>
+        <a href="https://drive.google.com/file/d/19F6h5saxu6bHu-1Wqu5egcqS_FgAiXSw/view?usp=sharing" target="_blank">Week 12 Solutions</a>
+      </td>
     </tr>
     <tr>
       <td>15.12.2026</td>
