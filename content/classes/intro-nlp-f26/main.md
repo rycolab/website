@@ -455,6 +455,16 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
     </tr>
     
+    <!-- Parked until it is decided whether Bias and Fairness in NLP is taught on 15.12.2026:
+    <tr>
+      <td>Bias and Fairness in NLP</td>
+      <td><a href="https://papers.nips.cc/paper/6228-man-is-to-computer-programmer-as-woman-is-to-homemaker-debiasing-word-embeddings.pdf" target="_blank">Bolukabasi et al. (2016)</a></br>
+        <a href="https://arxiv.org/abs/1903.03862" target="_blank">Gonen and Goldberg (2019)</a></br>
+        <a href="https://arxiv.org/abs/1909.00871" target="_blank">Hall Maudslay et al. (2019)</a></br>
+        <a href="https://arxiv.org/abs/2009.09435" target="_blank">Vargas and Cotterell (2020)</a></br>
+        <a href="http://ciml.info/dl/v0_99/ciml-v0_99-ch08.pdf" target="_blank">A Course in Machine Learning Chapter 8</a></td>
+    </tr>
+    -->
   </tbody>
 </table>
 
@@ -594,15 +604,19 @@ We will send out 10 minute slots for you to sign up for closer to the time on Mo
       <td></td>
     </tr>
     
-    <!-- Parked until it is decided whether Bias and Fairness in NLP is taught on 15.12.2026:
-    <tr>
-      <td>Bias and Fairness in NLP</td>
-      <td><a href="https://papers.nips.cc/paper/6228-man-is-to-computer-programmer-as-woman-is-to-homemaker-debiasing-word-embeddings.pdf" target="_blank">Bolukabasi et al. (2016)</a></br>
-        <a href="https://arxiv.org/abs/1903.03862" target="_blank">Gonen and Goldberg (2019)</a></br>
-        <a href="https://arxiv.org/abs/1909.00871" target="_blank">Hall Maudslay et al. (2019)</a></br>
-        <a href="https://arxiv.org/abs/2009.09435" target="_blank">Vargas and Cotterell (2020)</a></br>
-        <a href="http://ciml.info/dl/v0_99/ciml-v0_99-ch08.pdf" target="_blank">A Course in Machine Learning Chapter 8</a></td>
-    </tr>
-    -->
   </tbody>
 </table>
+
+
+## Practice Exams
+
+- [F2024 Practice Exam Solutions](https://drive.google.com/file/d/1bX_QqKE6jXFOFkMB5UHMMhpZORhzOJYx/view?usp=sharing)
+- [F2024 Practice Exam](https://drive.google.com/file/d/1RhGvWrMxbrIo-ev8Z9P4hTqogNM-4O4T/view?usp=sharing)
+- [F2023 Practice Exam Solutions](https://drive.google.com/file/d/1DX3KTILiR1FdY-vPVInK3yHQERwub1CD/view?usp=sharing)
+- [F2023 Practice Exam](https://drive.google.com/file/d/1ze_cyYVQ3F1sbC7ueDC-OS56UfSOCWNa/view?usp=sharing)
+
+#### Older Practice Exams
+- [F2021 Practice Exam Solutions](https://drive.google.com/file/d/19x6k4V2uaS-9cIDPbpd0YVTTaFzyqdJS/view?usp=sharing)
+- [F2021 Practice Exam](https://drive.google.com/file/d/1JBIgAL5VXXY2Lo8UZQtRx6NYLzExH1Mt/view?usp=sharing)
+- [S2021 Practice Exam Solutions](https://drive.google.com/file/d/1sv4GoNrAtRzlV5Ddk9JqBxe2IgTX_ttv/view?usp=sharing)
+- [S2021 Practice Exam](https://drive.google.com/file/d/1Fs0CYuLG-sBLZJwthChU8wqYyzBBOoPi/view?usp=sharing)
